@@ -17,6 +17,3 @@ dev = [
 # Resolve only releases at least 7 days old. Many worms in 2026 shipped as new
 # versions of trusted packages and were pulled within days.
 exclude-newer = "7 days"
-# certifi 2026.10.19 is the only fix for GHSA-6q48-6c7w-9gw2 and was 5 days old
-# when pinned. Remove this line after 2026-10-27, when it clears the window.
-exclude-newer-package = { certifi = false }
