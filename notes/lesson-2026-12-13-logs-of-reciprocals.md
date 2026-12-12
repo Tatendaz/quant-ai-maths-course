@@ -22,10 +22,11 @@ Why: 1/x = x⁻¹, and log(x⁻¹) = −1 · log(x).
 | 1 | log₂(1/2), after the $100 → $50 fall | −1 | Yes |
 | 2 | log₁₀(1/1000) | −3 | Yes |
 
-## Takeaway
+## Feedback
 
-The August slip did not come back: both answers negated the log rather than
-reciprocating it (the wrong answer would have been 1/3 for Q2).
+Both correct. The rule is log(1/x) = −log(x). The August slip did not come back:
+both answers negated the log rather than reciprocating it (the slip would have
+given 1/3 for Q2).
 
 **Next:** the next log topic in Week 1's refresh, such as the log of a quotient or
 change of base.
