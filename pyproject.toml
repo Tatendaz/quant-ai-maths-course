@@ -3,7 +3,7 @@ name = "quant-ai-maths-course"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
-    "jupyterlab>=4.6.6",
+    "jupyterlab>=4.7.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
 ]
